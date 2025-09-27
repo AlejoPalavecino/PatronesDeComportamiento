@@ -1,7 +1,10 @@
-package ChainofResponsibility;
+package PatronesDeComportamiento.ChainofResponsibility;
+
+import PatronesDeComportamiento.ChainofResponsibility.Handler;
+import PatronesDeComportamiento.ChainofResponsibility.Solicitud;
 
 // Implementación base que ahorra repetir setNext y la delegación
-abstract class BaseHandler implements Handler {
+public abstract class BaseHandler implements Handler {
     protected Handler next; // a quién le paso la pelota si yo no puedo
 
     @Override

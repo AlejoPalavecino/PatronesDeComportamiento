@@ -1,12 +1,12 @@
-package ChainofResponsibility;
+package PatronesDeComportamiento.ChainofResponsibility;
 
-import java.util.*;
+import PatronesDeComportamiento.Entidades.*;
 
-// Clase que representa la solicitud de tutoría
-class Solicitud {
-    private String alumno;     // nombre del alumno que pide la tutoría
-    private String tema;       // tema de la tutoría
-    private int nivel;         // 1 = fácil, 2 = medio, 3+ = complejo
+public class Solicitud {
+    private Alumno alumno;
+    private Curso curso;
+    private String tema;
+    private int nivel;  // 1 = fácil, 2 = medio, 3+ = complejo
 
     public Solicitud(String alumno, String tema, int nivel) {
         this.alumno = alumno;
@@ -20,7 +20,7 @@ class Solicitud {
 
     @Override
     public String toString() {
-        // toString sencillo para imprimir la solicitud de forma legible
+        // toString para imprimir la solicitud de forma legible
         return "Solicitud{alumno='" + alumno + "', tema='" + tema + "', nivel=" + nivel + "}";
     }
 }
